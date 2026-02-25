@@ -1,0 +1,7 @@
+@import "../tailwind.css";
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    sans-serif;
+}
+
